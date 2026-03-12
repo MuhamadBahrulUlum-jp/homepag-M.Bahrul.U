@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+nav {
+    background-color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-bottom: 2px solid #f4A166;   
+}
+
+nav a{
+    text-decoration: none;
+}
+
+.brand {
+    background-color:orange;
+    border-radius: 15px;
+    margin: 0;
+    padding: 8px;
+    text-align: center;
+    border: none;
+    background-size: cover;
+    
+}
+
+nav .brand a{
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+nav .menu a{
+    font-size: 18px;
+    color: white;
+    background-color: orange;
+    border-radius: 10px;
+    padding: 8px;
+
+}
+
+nav .menu{
+    margin-right: 100px;
+    display: flex;
+    gap: 25px;
+}
+
+#home {
+    background-image: url(./assets/background.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#home h1 {
+    font-size: 70px;
+    width: 50%;
+    color: whitesmoke;
+}
+
+#home button {
+    margin-top: 10px;
+    border: none;
+    background-color: orange;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#home a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+#menu {
+    background-color: white;
+    text-align: center;
+}
+
+#menu h2 {
+    font-size: 40px;
+    margin-top: 80px;
+}
+
+.menu-item {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    margin-top: 80px;
+    gap: 70px;
+
+}
+
+.card {
+    background-color: #fedbaf;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.card h3 {
+    margin-top: 40px;
+    margin-bottom: 0;
+}
+
+.card p {
+    background-color: white;
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid #ff6a00;
+}
+
+footer{
+    background-color: gray;
+    padding: 5px;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
